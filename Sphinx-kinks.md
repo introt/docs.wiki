@@ -4,7 +4,7 @@
 
 I: https://github.com/bitprophet/alabaster/issues/139
 
-F: Use [this alabaster fork](https://github.com/introt/alabaster/tree/patch-1). Overriding with `_static/alabaster.css` isn't recommended, but apparently the content quality assurance doesn't cover the website's source!
+F: Use this alabaster fork: https://github.com/introt/alabaster/tree/patch-1
 
 ### P: CSS won't load on GitHub Pages!
 
