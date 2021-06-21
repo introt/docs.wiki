@@ -1,10 +1,10 @@
 ## Encountered problems and their solutions in a PIF-format (Problem, Issue, Fix)
 
-### P: Website width is borked on mobile!
+### P: Website width is borked on mobile and related CSS problems
 
 I: https://github.com/bitprophet/alabaster/issues/139
 
-F: https://github.com/introt/docs/commit/d07a033f4b8e1309a48f014104ce562d8535eda6
+F: Use [this alabaster fork](https://github.com/introt/alabaster/tree/patch-1). Overriding with `_static/alabaster.css` isn't recommended, but apparently the content quality assurance doesn't cover the website's source!
 
 ### P: CSS won't load on GitHub Pages!
 
